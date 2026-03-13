@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U.K. Institute - Best Spoken English & Personality Development | Indore</title>
+    <meta name="description" content="Best Spoken English Institute in Indore. Learn fluent English, personality development & interview preparation with 5+ years experienced trainer Arpit Pipal. Call 9770039306">
+    <meta name="keywords" content="spoken english indore, english speaking course indore, personality development indore, interview preparation indore">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="U.K. Institute - Best Spoken English in Indore">
+    <meta property="og:description" content="Join the #1 Spoken English Institute in Indore. 500+ Students Trained!">
+    <meta property="og:image" content="{{ url_for('static', filename='images/classroom1.jpg') }}">
+    <meta property="og:url" content="{{ request.url }}">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="{{ url_for('static', filename='images/favicon.ico') }}" type="image/x-icon">
+    <link rel="apple-touch-icon" href="{{ url_for('static', filename='images/logo.png') }}">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="{{ url_for('static', filename='images/logo.png') }}" as="image">
+    <link rel="preload" href="{{ url_for('static', filename='images/classroom1.jpg') }}" as="image">
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919770039306?text=Hi%2C%20I%20want%20to%20enroll%20in%20Spoken%20English%20course%20at%20U.K.%20Institute" 
+       class="whatsapp" target="_blank" rel="noopener">
+        Chat on WhatsApp
+    </a>
+
+    <!-- HEADER -->
+    <header>
+        <h1>U.K. Institute of Spoken English & Personality Development</h1>
+        <p>Where Fluency Meets Personality</p>
+        <p>Learn English Fluently | Build Confidence | Get Your Dream Job</p>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo-section">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" alt="U.K. Institute Logo" class="logo" loading="lazy">
+            <span>U.K. Institute</span>
+        </div>
+        
+        <div class="menu" id="mobileMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#batches">Batches</a>
+            <a href="#admission">Admission</a>
+            <a href="#contact">Contact</a>
+            <a href="/login" style="background: #ffd700; color: #0b3d91;">Login</a>
+            <a href="/signup" class="btn" style="padding: 10px 20px; font-size: 0.9rem;">Signup</a>
+        </div>
+        
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h2>Speak English <span style="color: #ffd700;">Fluently</span></h2>
+            <p>
+                Join Indore's <strong>#1</strong> Spoken English Institute and 
+                transform your communication skills in just <strong>3 months</strong>.
+            </p>
+            <a href="#admission" class="btn">Enroll Now - Limited Seats!</a>
+            <a href="#admission" class="btn">View Courses</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About U.K. Institute</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center; font-size: 1.2rem; line-height: 1.8;">
+            <p style="font-size: 1.3rem; color: #0b3d91; margin-bottom: 30px;">
+                <strong>Transform Your Future with Fluent English</strong>
+            </p>
+            <p>
+                U.K. Institute helps students like you improve communication skills, 
+                build confidence, and prepare for interviews. Founded by 
+                <strong>Arpit Pipal</strong> with <strong>5+ years</strong> of teaching experience.
+            </p>
+            <div style="background: linear-gradient(135deg, #0077ff, #0056cc); color: white; padding: 25px; border-radius: 15px; margin-top: 30px; display: inline-block;">
+                <strong>📍 1st Floor, Sukhdev Nagar, Kalani Nagar Square, Indore</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses">
+        <h2>Our Popular Courses</h2>
+        <div class="course-box">
+            <h3>📘 Basic Spoken English</h3>
+            <p>Perfect for beginners. Learn daily conversation, grammar & pronunciation in 3 months.</p>
+        </div>
+        <div class="course-box">
+            <h3>🚀 Advanced Spoken English</h3>
+            <p>Professional level speaking for job interviews & business communication.</p>
+        </div>
+        <div class="course-box">
+            <h3>💼 Personality Development</h3>
+            <p>Build confidence, body language, grooming & soft skills.</p>
+        </div>
+        <div class="course-box">
+            <h3>🎯 Interview Preparation</h3>
+            <p>100% job-ready with mock interviews, GD preparation & resume building.</p>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="why">
+        <h2>Why Choose U.K. Institute?</h2>
+        <div class="course-box">
+            <p>✔️ 5+ Years Experienced Trainer - Arpit Pipal</p>
+            <p>✔️ Real Conversation Practice (Not Bookish)</p>
+            <p>✔️ Small Batches (Max 15 Students)</p>
+            <p>✔️ 100% Job Interview Preparation</p>
+            <p>✔️ Personality Development Included</p>
+            <p>✔️ Affordable Fees - EMI Available</p>
+            <p>✔️ Flexible Morning/Evening Batches</p>
+            <p>✔️ 500+ Students Successfully Trained</p>
+            <p>✔️ Lifetime Support After Course</p>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements">
+        <h2>Our Success Numbers</h2>
+        <div class="course-box">
+            <p>🎓 500+ Students Trained</p>
+            <p>🏆 5+ Years Teaching Experience</p>
+            <p>📚 10+ Daily Batches Running</p>
+            <p>💼 95% Job Placement Assistance</p>
+            <p>⭐ 4.9/5 Student Rating</p>
+            <p>📍 Indore's Most Trusted Institute</p>
+        </div>
+    </section>
+
+    <!-- BATCHES -->
+    <section id="batches">
+        <h2>Flexible Batch Timings</h2>
+        <div class="course-box" style="background: linear-gradient(135deg, #28a745, #20c997); color: white;">
+            <h3>🌅 Morning Batches</h3>
+            <p>7:00 - 8:00 AM</p>
+            <p>8:00 - 9:00 AM</p>
+            <p>9:00 - 10:00 AM</p>
+            <p>10:00 - 11:00 AM</p>
+            <p><strong>Limited Seats Available</strong></p>
+        </div>
+        <div class="course-box" style="background: linear-gradient(135deg, #fd7e14, #f8b500); color: white;">
+            <h3>🌆 Evening Batches</h3>
+            <p>4:00 - 5:00 PM</p>
+            <p>5:00 - 6:00 PM</p>
+            <p>6:00 - 7:00 PM</p>
+            <p>7:00 - 8:00 PM</p>
+            <p><strong>Most Popular!</strong></p>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+        <h2>Modern Classroom Facilities</h2>
+        <div class="gallery-container">
+            <img src="{{ url_for('static', filename='images/classroom1.jpg') }}" alt="Spacious Classroom" loading="lazy">
+            <img src="{{ url_for('static', filename='images/Offices.png') }}" alt="Training Session" loading="lazy">
+            <img src="{{ url_for('static', filename='images/classroom1.jpg') }}" alt="Student Activities" loading="lazy">
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews">
+        <h2>What Students Say</h2>
+        <div class="review-container">
+            <div class="review-card">
+                <p>"My English speaking confidence improved 100% in 3 months. Got job in MNC!"</p>
+                <h4>— Rahul Sharma, B.Tech Student</h4>
+            </div>
+            <div class="review-card">
+                <p>"Best Spoken English institute in Indore. Practical teaching method."</p>
+                <h4>— Priya Patel, Working Professional</h4>
+            </div>
+            <div class="review-card">
+                <p>"Interview preparation was excellent. Cleared 3 interviews in first month!"</p>
+                <h4>— Amit Kumar, Job Seeker</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMISSION FORM -->
+    <section id="admission" class="admission-section">
+        <h2>Apply for Admission Now</h2>
+        <p style="text-align: center; font-size: 1.2rem; margin-bottom: 40px; color: #666;">
+            Fill form below - Our expert will call you in 5 minutes!
+        </p>
+        <div class="admission-form">
+            <form action="/signup" method="post" id="admissionForm">
+                <input type="text" name="name" placeholder="Full Name *" required maxlength="50">
+                <input type="email" name="email" placeholder="Email Address *" required>
+                <input type="tel" name="phone" placeholder="Phone Number (10 digits) *" required pattern="[6-9]\d{9}" title="10 digit mobile number starting with 6-9">
+                <select name="course" required>
+                    <option value="">Select Your Course</option>
+                    <option>Basic Spoken English </option>
+                    <option>Advanced Spoken English </option>
+                    <option>Personality Development </option>
+                    <option>Interview Preparation </option>
+                    <option>Complete Package </option>
+                </select>
+                <input type="password" name="password" placeholder="Create Password *" required minlength="6">
+                <button type="submit" class="btn">🔥 Apply Now - Secure Your Seat!</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="call-section">
+        <h2>Ready to Transform Your Career?</h2>
+        <h3>📞 Call Now: <strong>97700 39306</strong></h3>
+        <p style="font-size: 1.2rem;">Contact for course details, fees & batch availability</p>
+        <a href="tel:+919770039306" class="btn" style="margin-top: 25px; display: inline-block;">Call Now</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Visit Us Today</h2>
+        <div style="max-width: 800px; margin: 0 auto 40px; text-align: center; font-size: 1.2rem; line-height: 1.8;">
+            <p><strong>📍 Address:</strong></p>
+            <p style="font-size: 1.3rem; margin: 20px 0;">
+                1st Floor, 3 Sukhdev Nagar<br>
+                Above Union Bank<br>
+                Opposite Bank of Baroda<br>
+                Kalani Nagar Square, Airport Road<br>
+                Indore (M.P.) 452005
+            </p>
+            <p><strong>📞 97700 39306 | 📧 info@ukinstitute.in</strong></p>
+        </div>
+        
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.9290574999997!2d75.784999!3d22.721399!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c43e8f8f8f8f8%3A0x8f8f8f8f8f8f8f8f!2sKalani%20Nagar%20Square%2C%20Indore!5e0!3m2!1sen!2sin!4v1699999999999!5m2!1sen!2sin" 
+            width="100%" 
+            height="450"
+            style="border:0; border-radius: 20px;" 
+            allowfullscreen="" 
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <p><strong>© 2026 U.K. Institute of Spoken English</strong></p>
+            <p>Founder: <strong>Arpit Pipal</strong> | 5+ Years Experience</p>
+            <h3>📞 Admission Helpline: 97700 39306</h3>
+            <p>1st Floor, Sukhdev Nagar, Kalani Nagar Square, Indore, MP</p>
+            
+            <div class="footer-links">
+                <p><strong>Quick Links:</strong></p>
+                <p>
+                    <a href="#home" style="color: #ccc; text-decoration: none;">Home</a> | 
+                    <a href="#courses" style="color: #ccc; text-decoration: none;">Courses</a> | 
+                    <a href="#batches" style="color: #ccc; text-decoration: none;">Batches</a> | 
+                    <a href="#admission" style="color: #ccc; text-decoration: none;">Admission</a> | 
+                    <a href="#contact" style="color: #ccc; text-decoration: none;">Contact</a>
+                    <a href="#"style="color: #ccc; text-decoration: none;">📘 Facebook</a>
+                    <a href="#" style="color: #ccc; text-decoration: none;">📸 Instagram</a>
+                    <a href="#" style="color: #ccc; text-decoration: none;">▶ YouTube</a>
+                    <a href="https://wa.me/919770039306"style="color: #ccc; text-decoration: none;">📱 WhatsApp</a>
+                </p>
+                <p style="font-size: 0.9rem; opacity: 0.7; margin-top: 20px;">
+                    Designed with ❤️ for U.K. Institute | All Rights Reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('active');
+        }
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu
+                document.getElementById('mobileMenu').classList.remove('active');
+            });
+        });
+
+        // Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all course boxes and sections
+        document.querySelectorAll('.course-box, .review-card, .gallery-container img').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Form Validation
+        document.getElementById('admissionForm').addEventListener('submit', function(e) {
+            const phone = document.querySelector('input[name="phone"]').value;
+            const phoneRegex = /^[6-9]\d{9}$/;
+            
+            if (!phoneRegex.test(phone)) {
+                e.preventDefault();
+                alert('❌ Please enter valid 10-digit Indian mobile number (starts with 6-9)');
+                return false;
+            }
+            
+            // Show success message
+            alert('✅ Thank you! Our expert will call you in 5 minutes!');
+        });
+
+        // WhatsApp Click Tracking
+        document.querySelector('.whatsapp').addEventListener('click', function() {
+            console.log('WhatsApp clicked - Lead generated!');
+        });
+
+        // Navbar background on scroll
+       window.addEventListener('scroll', () => {
+    const navbar = document.querySelector('.navbar');
+    if (window.scrollY > 100) {
+        navbar.style.background = 'rgba(11, 61, 145, 0.95)';
+        navbar.style.backdropFilter = 'blur(20px)';
+    } else {
+        navbar.style.background = '#0b3d91';
+        navbar.style.backdropFilter = 'none';
+    }
+});
+
+</script>
+
+</body>
+</html>

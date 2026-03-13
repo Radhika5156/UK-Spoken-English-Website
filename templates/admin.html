@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Admin Dashboard</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+table{
+margin:auto;
+margin-top:40px;
+border-collapse:collapse;
+width:70%;
+background:white;
+}
+
+th,td{
+padding:12px;
+border:1px solid #ddd;
+}
+
+th{
+background:#333;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Admin Dashboard</h2>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Course</th>
+</tr>
+
+{% for student in students %}
+
+<tr>
+
+<td>{{ student.name }}</td>
+<td>{{ student.email }}</td>
+<td>{{ student.phone }}</td>
+<td>{{ student.course }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>
