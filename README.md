@@ -1,4 +1,4 @@
-# U.K. Institute of Spoken English & Personality Development Website
+<img width="330" height="529" alt="image" src="https://github.com/user-attachments/assets/af3725e5-65bd-47b8-a033-505d084dd633" /># U.K. Institute of Spoken English & Personality Development Website
 
 A web application developed using **Flask (Python)** for managing student registrations for a Spoken English institute.
 
@@ -58,7 +58,7 @@ https://uk-spoken-english-website.onrender.com
 
 ### 📊 Student Data (Admin View)
 
-![Admin](screenshorts/admin.png)
+![Admin](screenshots/admin.png)
 
 ---
 
