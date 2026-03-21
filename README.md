@@ -52,8 +52,7 @@ https://uk-spoken-english-website.onrender.com
 ![Login Page](screenshots/Login.png)
 
 ### 📝 Admission Page
-
-![Admin Dashboard](screenshots/admission.png)
+![Admission Page](screenshots/admission.png)
 
 
 ### 📊 Student Data (Admin View)
