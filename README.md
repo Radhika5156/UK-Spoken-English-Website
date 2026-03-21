@@ -14,7 +14,7 @@ https://uk-spoken-english-website.onrender.com
 
 ## 🚀 Features
 
-* Student Signup / Registration
+* Student Registration (Admission Form)
 * Student Login System
 * Admin Dashboard to view registered students
 * Admission form for courses
@@ -53,12 +53,12 @@ https://uk-spoken-english-website.onrender.com
 
 ### 📝 Admission Page
 
-![Admin Dashboard](screenshots/Admin.png)
+![Admin Dashboard](screenshots/admission.png)
 
 
 ### 📊 Student Data (Admin View)
 
-![Admin](images/adminV.png)
+![Admin](images/admin.png)
 
 ---
 
@@ -87,6 +87,7 @@ screenshots/
     signup.png
     login.png
     admin.png
+    admission.png
 ```
 
 ---
@@ -141,11 +142,12 @@ http://127.0.0.1:5000/admin
 
 ---
 
-## 👩‍💻 Author
+## 👩‍💻 Developer
 
 **Radhika Vyas**
 
-Student Project – Web Development using Flask
+Freelance Web Developer  
+Developed for a local Spoken English Institute
 
 ---
 
@@ -159,13 +161,15 @@ Student Project – Web Development using Flask
 
 ---
 
-## ⚠ Disclaimer
+## 📌 Project Note
 
-This project was developed for **educational and demonstration purposes only**.
-The institute name and content are used only to demonstrate the functionality of the web application and do not represent the official website of the institute.
+This website was developed as a **real-world client project** for a Spoken English & Personality Development Institute.
+
+The application is designed to handle student registrations, login functionality, and basic admin-level data management.
 
 ---
 
 ## 📜 License
 
-This project is created for educational purposes.
+This project is developed for client use.  
+Code reuse or distribution should be done with permission.
