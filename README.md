@@ -58,7 +58,7 @@ https://uk-spoken-english-website.onrender.com
 
 ### 📊 Student Data (Admin View)
 
-![Admin](images/admin.png)
+![Admin](screenshorts/admin.png)
 
 ---
 
