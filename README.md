@@ -41,19 +41,19 @@ https://uk-spoken-english-website.onrender.com
 
 ### 🏠 Home Page
 
-![Home Page](screenshots/Home.png)
+![Home Page](screenshots/Home Page.png)
 
 ### Signup Page
 
-![Signup Page](screenshots/Signup.png)
+![Signup Page](screenshots/Signup Page.png)
 
 ### 🔐 Login Page
 
-![Login Page](screenshots/Login.png)
+![Login Page](screenshots/Login Page.png)
 
 ### 📝 Admission Page
 
-![Admin Dashboard](screenshots/Admin.png)
+![Admin Dashboard](screenshots/Admin Page.png)
 
 
 ### 📊 Student Data (Admin View)
